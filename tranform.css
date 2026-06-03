@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color:rgba(14, 4, 57, 0.932);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+@keyframes slideUpFade {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.1);
+    text-align: center;
+    width: 300px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: slideUpFade 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(255, 255, 255, 0.15);
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    filter: grayscale(100%); 
+    transition: filter 2s ease; 
+}
+
+.profile-img:hover {
+    filter: grayscale(0%);
+}
+
+.name {
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.job-title {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.follow-btn {
+    background-color:rgba(14, 4, 57, 0.932);
+    color: #fff;
+    border: 2px solid transparent;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 25px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.3s, transform 0.2s, border-color 0.3s;
+    outline: none;
+}
+
+.follow-btn:hover {
+    transform: scale(1.05);
+}
+
+.follow-btn:active {
+    transform: scale(0.95);
+}
+
+.follow-btn:focus {
+    background-color: #00bcd4; 
+    color: #fff;
+    border-color: #008ba3; 
+    box-shadow: 0 0 10px rgba(0, 188, 212, 0.5);
+}
+
+
+.arrow {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+
+.follow-btn:hover .arrow {
+    transform: translateX(5px);
+}
